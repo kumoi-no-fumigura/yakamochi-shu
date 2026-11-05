@@ -29,7 +29,10 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": "",
+ "translation": {
+  "count": 295,
+  "note": "AI による現代語訳"
+ },
  "blocks": [
   {
    "id": "zkt-yakamochi-0001",
@@ -4174,7 +4177,7 @@
   "blocks": 295,
   "chars": 6980,
   "poems": 295,
-  "yaku": 0,
+  "yaku": 295,
   "editions": 1,
   "updated": "2026-11-04",
   "updated_at": "2026-11-04T17:09:05+09:00"
